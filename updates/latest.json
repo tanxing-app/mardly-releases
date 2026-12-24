@@ -1,11 +1,11 @@
 {
-  "version": "0.1.2",
-  "notes": "新增「关于 Mardly」、使用帮助和反馈入口；支持切换主题与字体大小（6 档，⌘+/⌘-/⌘0）；更新改为退出应用时自动安装，并新增备用更新源。",
-  "pub_date": "2026-12-23T15:33:51Z",
+  "version": "0.1.3",
+  "notes": "参考面板（关于/使用帮助/卸载说明）的关闭按钮改为 macOS 左上角红点；安装包窗口底部加了一行卸载提示，不再放独立的卸载说明文件图标。",
+  "pub_date": "2026-12-24T14:19:01Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTRW9YRzViZE05Tk1ZT29CUjRPaFlJdWVaRmh3Zm9ocXM5anpuOWgyanJ6NDJZakxyR3VSamhyc3BHSmc2Tm5iK3lZajF4eGtXVW85b2ZNU0tUOFhqcUcxWlZ3MGszZndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQwMDI2CWZpbGU6TWFyZGx5LmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMgpLQ0dzUjRRYk5saEdNamhMdXA2MHJjMis1SmRmdDYrYkVEY2tmdVdCYU5HelFhUGZnK2JJY21JcU1kbkhhUjMvVW5pK3Q4bG9zVldoV1VPZWpYdkpDQT09Cg==",
-      "url": "https://tanxing-app.github.io/mardly-releases/downloads/Mardly_0.1.2_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTRW9YRzViZE05Tk9uNzREeE43MGtZbHJuRnVSYlQ1Mm5OZ25saHkrMlVOa1FKWENrYjZJbGRUdW01M1laeUxLK2FtandRT0dNd1pyN1Q0Y3g0YXNyTkpvaXlpdmpNK0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTIxOTQwCWZpbGU6TWFyZGx5LmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMwpCellOMmxxcERqZFhkMDZoVFg2aFJUSVplN3BkWUQ3M01uRE44bkNZNVFXeUhHS1JxdEFKOWJ1d212cFVqZCtPakt5bXR6TUJ6dnVhdzk5T3hBWWtBUT09Cg==",
+      "url": "https://tanxing-app.github.io/mardly-releases/downloads/Mardly_0.1.3_aarch64.app.tar.gz"
     }
   }
 }
