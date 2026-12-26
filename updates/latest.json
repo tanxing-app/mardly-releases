@@ -1,11 +1,11 @@
 {
-  "version": "0.1.3",
-  "notes": "参考面板（关于/使用帮助/卸载说明）的关闭按钮改为 macOS 左上角红点；安装包窗口底部加了一行卸载提示，不再放独立的卸载说明文件图标。",
-  "pub_date": "2026-12-24T14:19:01Z",
+  "version": "0.1.4",
+  "notes": "参考面板（关于/使用帮助/卸载说明）打开时不再自动选中关闭按钮；红圈里的 × 改为居中显示；安装包窗口取消了独立卸载文件图标，底部提示不再被窗口边缘裁切。",
+  "pub_date": "2026-12-26T15:31:24Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTRW9YRzViZE05Tk9uNzREeE43MGtZbHJuRnVSYlQ1Mm5OZ25saHkrMlVOa1FKWENrYjZJbGRUdW01M1laeUxLK2FtandRT0dNd1pyN1Q0Y3g0YXNyTkpvaXlpdmpNK0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTIxOTQwCWZpbGU6TWFyZGx5LmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMwpCellOMmxxcERqZFhkMDZoVFg2aFJUSVplN3BkWUQ3M01uRE44bkNZNVFXeUhHS1JxdEFKOWJ1d212cFVqZCtPakt5bXR6TUJ6dnVhdzk5T3hBWWtBUT09Cg==",
-      "url": "https://tanxing-app.github.io/mardly-releases/downloads/Mardly_0.1.3_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTRW9YRzViZE05TklzNko1dURiNm54a0tYdHQwZGhkMEVpWGtQTHdWUTY0MjZKQ01tUzhzKzlkdGxSd2RPVHh3UTVrdFJKNlRTVEJZSVNNUERlbW0wbVRwa0FiSll3NkFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mjk5MDg0CWZpbGU6TWFyZGx5XzAuMS40X2FhcmNoNjQuYXBwLnRhci5negl2ZXJzaW9uOjAuMS40CnJ5dXcxNDZpT2o3YmdXWU80T2s1bGx0SjRSZGNQK3d6VlcwOTFQM3EzWjRVbUhQeHRGQlVjaXJvNkJJTUNLSUllSGl6RjJ3Um1pSHJLZ1M2ZXV6VEN3PT0K",
+      "url": "https://tanxing-app.github.io/mardly-releases/downloads/Mardly_0.1.4_aarch64.app.tar.gz"
     }
   }
 }
