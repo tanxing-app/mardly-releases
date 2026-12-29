@@ -1,11 +1,11 @@
 {
-  "version": "0.1.5",
-  "notes": "新增「保存前的版本」：菜单「文件 → 恢复到上一次保存前…」可查看并恢复之前的版本；编辑菜单新增「复制纯文本」与「复制 Markdown 源码」。",
-  "pub_date": "2026-12-28T14:44:45Z",
+  "version": "0.1.6",
+  "notes": "修复「复制纯文本」「复制 Markdown 源码」写入剪贴板无效的问题，复制后可在其他应用和源码框中正常粘贴。",
+  "pub_date": "2026-12-29T14:58:34Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTRW9YRzViZE05Tkd6NGl0cTh4dHhzZkVLcmdReDdWb3dVSmVMNnVSZFBxRVdaSGhVZUIwQndWK3pKU3R1Y0xlZTM5azNFQmhySjlTYm9vakFSVEdUMDlYZWtFdVdhbWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDY5MDg1CWZpbGU6TWFyZGx5XzAuMS41X2FhcmNoNjQuYXBwLnRhci5negl2ZXJzaW9uOjAuMS41Ck5iRVJpUTc4WFJZVXFaMjNlTkh6dVk1QlFaY1BCL2R4UURYNktLODRpTllxOGlZSlJyZVlOT0NiMmxmNkJIRnMzdmFIeFdjUVBSdGZReGZZN1VwNEF3PT0K",
-      "url": "https://tanxing-app.github.io/mardly-releases/downloads/Mardly_0.1.5_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTRW9YRzViZE05TkxtTndhZjdtN0hZb0paKzROelNKcFFPdUljeFgxR21ISFJaTE0yNWFaZmR3cktzaTdDUzQwQ0krNnlPd0o0aXFxbWRJOHlRb3hoZi80aTFtVWcwM3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTU2MzEzCWZpbGU6TWFyZGx5XzAuMS42X2FhcmNoNjQuYXBwLnRhci5negl2ZXJzaW9uOjAuMS42ClJ2WEszYU9DMmtaRjZxWWJqaHhkeXRBbHlubm5TOGNYL1U2aTJaYlE3cnFhdkpZaU81Q2JXZjl3STVqeDN0K0FoTGxpVkRqNVFxU09WZWFVeVQ4c0JnPT0K",
+      "url": "https://tanxing-app.github.io/mardly-releases/downloads/Mardly_0.1.6_aarch64.app.tar.gz"
     }
   }
 }
