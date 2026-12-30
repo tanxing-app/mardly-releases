@@ -1,11 +1,11 @@
 {
-  "version": "0.1.6",
-  "notes": "修复「复制纯文本」「复制 Markdown 源码」写入剪贴板无效的问题，复制后可在其他应用和源码框中正常粘贴。",
-  "pub_date": "2026-12-29T14:58:34Z",
+  "version": "0.1.7",
+  "notes": "新增阅读设置（字号/主题/阅读背景）；新增保存、另存为、导出 HTML 与原生打印导出 PDF；新增大纲当前位置高亮与折叠。",
+  "pub_date": "2026-12-30T15:00:16Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTRW9YRzViZE05TkxtTndhZjdtN0hZb0paKzROelNKcFFPdUljeFgxR21ISFJaTE0yNWFaZmR3cktzaTdDUzQwQ0krNnlPd0o0aXFxbWRJOHlRb3hoZi80aTFtVWcwM3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTU2MzEzCWZpbGU6TWFyZGx5XzAuMS42X2FhcmNoNjQuYXBwLnRhci5negl2ZXJzaW9uOjAuMS42ClJ2WEszYU9DMmtaRjZxWWJqaHhkeXRBbHlubm5TOGNYL1U2aTJaYlE3cnFhdkpZaU81Q2JXZjl3STVqeDN0K0FoTGxpVkRqNVFxU09WZWFVeVQ4c0JnPT0K",
-      "url": "https://tanxing-app.github.io/mardly-releases/downloads/Mardly_0.1.6_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTRW9YRzViZE05TkdTVC9vWW04MkFOOUVnczFTaHA0QlgrV2NpdHhORU9WQ0h6bnkyYXAxV0FVRWhkQllpVkd5MWk5UmNtVk5RUzdGWVJobUM3bUZGRDgvMXFGRTFqQ1FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQyODE2CWZpbGU6TWFyZGx5XzAuMS43X2FhcmNoNjQuYXBwLnRhci5negl2ZXJzaW9uOjAuMS43ClZyR2F0ZE1STEh6L0pPRmpUbC9ESWp1Vk15T0JrWmwvdEZmalFpZ3pib1JiazN3MXgrSTN6SUNFOXkxNXNuUmNtbkRWM29YZjhLd0ZCL0FvTktaQkJ3PT0K",
+      "url": "https://tanxing-app.github.io/mardly-releases/downloads/Mardly_0.1.7_aarch64.app.tar.gz"
     }
   }
 }
